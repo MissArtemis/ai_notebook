@@ -87,13 +87,15 @@ class SyncTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'unclassified added code'):
                 verifier.main()
 
-    def test_index_preserves_existing_local_contest_reviews(self):
+    def test_index_preserves_existing_local_sections(self):
         index = self.root / 'leetcode/README.md'
-        local = '## 本地周赛复盘\n\n| 比赛 | 笔记 |\n| --- | --- |\n| 524 | [复盘](contests/local.md) |\n\n'
-        index.write_text('# 力扣笔记\n\n' + local + '## 复用与校验\n旧说明\n', encoding='utf-8')
+        templates = '## 本地算法模板\n\n- [差分数组](daily_challenge/no1094.ipynb)\n\n'
+        reviews = '## 本地周赛复盘\n\n| 比赛 | 笔记 |\n| --- | --- |\n| 524 | [复盘](contests/local.md) |\n\n'
+        index.write_text('# 力扣笔记\n\n' + templates + reviews + '## 复用与校验\n旧说明\n', encoding='utf-8')
         self.build()
         result = index.read_text(encoding='utf-8')
-        self.assertIn(local, result)
+        self.assertIn(templates + reviews, result)
+        self.assertEqual(result.count('## 本地算法模板'), 1)
         self.assertEqual(result.count('## 本地周赛复盘'), 1)
 
     def test_new_updated_unchanged_missing_are_distinct(self):

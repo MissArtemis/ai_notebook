@@ -38,6 +38,11 @@
 | [第 524 场周赛：公开文章与比赛通过代码](contests/weekly_524_public.ipynb) | [原文](https://leetcode.cn/discuss/post/lYH5ET/) |
 | [线段树公共模板：60、4099、2916 与 4086](social_media_note/segment_tree_four_problems_public.ipynb) | [原文](https://leetcode.cn/discuss/post/IKZnnt/) |
 
+## 本地算法模板
+
+- [1094. 拼车：差分数组模板](daily_challenge/no1094.ipynb)
+- [3964. 照亮道路的最少灯泡数：差分数组与贪心模板](daily_challenge/no3964.ipynb)
+
 ## 本地周赛复盘
 
 | 比赛 | 题解 | 代码 |
