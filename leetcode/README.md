@@ -40,7 +40,9 @@
 
 ## 本地算法模板
 
+- [536. 从字符串生成二叉树（前序 DFS 与共享指针）](daily_challenge/no536.ipynb)
 - [1094. 拼车：差分数组模板](daily_challenge/no1094.ipynb)
+- [2473. 购买苹果的最低成本（虚拟源点与 Dijkstra）](daily_challenge/no2473.ipynb)
 - [3964. 照亮道路的最少灯泡数：差分数组与贪心模板](daily_challenge/no3964.ipynb)
 
 ## 本地周赛复盘
